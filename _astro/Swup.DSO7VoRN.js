@@ -1,0 +1,1 @@
+export{t as default}from"./Swup.modern.D0ECCGXH.js";
