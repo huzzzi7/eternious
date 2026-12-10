@@ -1,0 +1,10 @@
+# Eternious
+
+> AI automation agency founded by M. Hanzala Shahid. Builds AI sales agents, CRM automation (GoHighLevel, HubSpot), WhatsApp/Telegram bots, and custom AI chatbots for businesses in the UK and US.
+
+## Pages
+
+- [Services](https://eternious.com/services/): AI sales agents, CRM automation, WhatsApp/Telegram bots, AI chatbots, workflow automation
+- [Portfolio](https://eternious.com/portfolio/): case studies
+- [About](https://eternious.com/about/): founder background and stack
+- [Contact](https://eternious.com/contact/)
