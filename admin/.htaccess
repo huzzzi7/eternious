@@ -1,0 +1,6 @@
+# the site-wide rule caches CSS for a year, which only suits hashed file names
+<IfModule mod_headers.c>
+  <FilesMatch "\.css$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

@@ -2,6 +2,11 @@
 Options -Indexes
 ErrorDocument 404 /404.html
 
+# settings and logs belong above this folder; if one ever lands here it must not be readable
+<FilesMatch "^\.env|\.(log|sql)$">
+  Require all denied
+</FilesMatch>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   # old addresses from the first build (about.html, portfolio/dyfana.html) move to the new ones

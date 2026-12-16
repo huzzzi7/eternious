@@ -1,4 +1,4 @@
-import{t as e}from"./Base.astro_astro_type_script_index_0_lang.DJXLOCPM.js";import{A as t,E as n,H as r,M as i,N as a,P as o,R as s,j as c,r as l}from"./three.module.9aDT5iY-.js";var u=`
+import{n as e}from"./Base.astro_astro_type_script_index_0_lang.D43xOK23.js";import{A as t,E as n,H as r,M as i,N as a,P as o,R as s,j as c,r as l}from"./three.module.9aDT5iY-.js";var u=`
   uniform vec2 uViewport;     // viewport size in px
   uniform float uBend;        // 0 = flat, 1 = full drum curl
   uniform float uDrumRadius;  // cylinder radius in px

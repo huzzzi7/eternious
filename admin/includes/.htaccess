@@ -1,0 +1,2 @@
+# PHP pages include these files; nobody should open them directly
+Require all denied
