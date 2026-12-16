@@ -51,17 +51,21 @@ query(
 );
 $id = db()->lastInsertId();
 
-// The message is already stored, so a mail problem is logged and the visitor still sees success
-try {
-    (new SmtpMailer())->send(
-        env('ADMIN_NOTIFY_EMAIL', env('SMTP_USER')),
-        "New message from $name" . ($subject === '' ? '' : ": $subject"),
-        "Name: $name\nEmail: $email\n" . ($subject === '' ? '' : "Subject: $subject\n") . "\n$message\n\nRead and reply: " . site_url("/admin/view.php?id=$id"),
-        null,
-        $email
-    );
-} catch (Throwable $e) {
-    app_log("Contact message $id was stored, but the notification email failed: " . $e->getMessage());
+// The message is already stored, so a mail problem is logged and the visitor still sees success.
+// ADMIN_NOTIFY_EMAIL may list several addresses, comma-separated; each gets its own copy.
+$notify = array_filter(array_map('trim', explode(',', env('ADMIN_NOTIFY_EMAIL', env('SMTP_USER')))));
+foreach ($notify as $to) {
+    try {
+        (new SmtpMailer())->send(
+            $to,
+            "New message from $name" . ($subject === '' ? '' : ": $subject"),
+            "Name: $name\nEmail: $email\n" . ($subject === '' ? '' : "Subject: $subject\n") . "\n$message\n\nRead and reply: " . site_url("/admin/view.php?id=$id"),
+            null,
+            $email
+        );
+    } catch (Throwable $e) {
+        app_log("Contact message $id was stored, but the notification to $to failed: " . $e->getMessage());
+    }
 }
 
 respond(200, THANKS);

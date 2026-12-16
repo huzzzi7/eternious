@@ -50,7 +50,7 @@ final class SmtpMailer
         if (env('SMTP_USER') === '' || env('SMTP_PASS') === '') {
             throw new RuntimeException('SMTP_USER or SMTP_PASS is missing from the .env file');
         }
-        $host = env('SMTP_HOST', 'smtp.gmail.com');
+        $host = env('SMTP_HOST', 'smtp.hostinger.com');
         $socket = @fsockopen($host, (int) env('SMTP_PORT', '587'), $code, $error, self::TIMEOUT);
         if (!$socket) {
             throw new RuntimeException("Could not connect to $host: $error");

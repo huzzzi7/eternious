@@ -1,10 +1,36 @@
 # Eternious
 
-> AI automation agency founded by M. Hanzala Shahid. Builds AI sales agents, CRM automation (GoHighLevel, HubSpot), WhatsApp/Telegram bots, and custom AI chatbots for businesses in the UK and US.
+> Eternious builds AI sales agents, CRM automation, and WhatsApp/Telegram bots for businesses in the UK and US. Founded by M. Hanzala Shahid. Contact: contact@eternious.com.
 
 ## Pages
 
+- [Home](https://eternious.com/): Eternious builds AI sales agents, CRM automation, and WhatsApp/Telegram bots for small businesses in the UK and US — built by M. Hanzala Shahid using n8n, GoHighLevel, OpenAI, and Claude.
 - [Services](https://eternious.com/services/): AI sales agents, CRM automation, WhatsApp/Telegram bots, AI chatbots, workflow automation
 - [Portfolio](https://eternious.com/portfolio/): case studies
 - [About](https://eternious.com/about/): founder background and stack
+- [Blog](https://eternious.com/blog/): guides on AI sales automation
 - [Contact](https://eternious.com/contact/)
+
+## Guides
+
+- [How Much Does an AI Sales Agent Cost in 2026?](https://eternious.com/blog/ai-sales-agent-cost-2026/): An AI sales agent has a one-off build cost and monthly running costs. At Eternious, fixed-price automation packages start at $50, WhatsApp AI automation is $199, and custom AI sales agents are quoted after a short discovery call. Running costs cover the AI model, automation platform, CRM and messaging fees.
+- [AI Chatbot vs AI Agent: What's the Difference?](https://eternious.com/blog/ai-chatbot-vs-ai-agent/): An AI chatbot answers questions in a conversation. An AI agent also takes action: it qualifies leads, updates your CRM, books calls and alerts your team. Both use the same language models; an agent is connected to your tools and decides which step comes next. Choose an agent when the costly work happens after the chat.
+- [n8n vs Make for CRM Automation: Which Should You Use?](https://eternious.com/blog/n8n-vs-make-crm-automation/): Choose n8n for CRM automation if you want self-hosting, data control, AI agents with custom logic, or many long workflows, because it charges per workflow run. Choose Make if you want a polished visual builder, no server and a low starting price, since it charges per step. Both connect to GoHighLevel and HubSpot.
+- [How to Automate Lead Follow-Up with AI (Step-by-Step)](https://eternious.com/blog/automate-lead-follow-up-with-ai/): Send every lead source to one workflow in n8n or Make, let an AI model score each lead hot, warm or cold, route it by score, update your CRM automatically, follow up on the channel the lead used, and alert a salesperson instantly about hot leads. Measure response time and contact rate before and after.
+- [WhatsApp Business API Automation: A Practical Guide](https://eternious.com/blog/whatsapp-business-api-automation-guide/): Use the WhatsApp Business Platform (API), through Meta or a provider, to automate WhatsApp. Reply with AI inside the 24-hour service window, start conversations with approved templates, message only people who opted in, and log every conversation in your CRM. Meta bills per message, by category and country.
+- [GoHighLevel vs HubSpot for Automation: An Honest Comparison](https://eternious.com/blog/gohighlevel-vs-hubspot-automation/): GoHighLevel suits agencies and small service businesses that want CRM, SMS, email, funnels and workflows in one flat-priced platform. HubSpot suits growing B2B teams that want a polished CRM, deep reporting and a large integration marketplace, priced per seat. Both automate well; GoHighLevel leans on messaging, HubSpot on the CRM record.
+- [AI Automation for Real Estate Agents: Use Cases That Actually Work](https://eternious.com/blog/ai-automation-real-estate-agents/): The AI automations that work for real estate agents are instant replies to every enquiry, AI qualification of buyers, renters, sellers and investors, one CRM fed by portals, WhatsApp and email, instant alerts for hot leads, and personal follow-ups. Start with instant replies; they give the quickest return.
+- [n8n AI Agent Tutorial: Building Your First Automated Workflow](https://eternious.com/blog/n8n-ai-agent-tutorial/): Start an n8n workflow with a Webhook trigger, add an AI Agent node with an OpenAI or Claude chat model, give it tools and memory, ask for structured output, route the result with a Switch node and write it to your CRM. Test with 10 to 20 real messages before activating it.
+
+## Case studies
+
+- [WhatsApp AI Support & Lead Qualification Bot — n8n + OpenAI](https://eternious.com/portfolio/whatsapp-ai-support-bot/): WhatsApp AI bot built with n8n and OpenAI: replies in under 10 seconds, qualifies leads, logs them in HubSpot. Lead capture 3× higher.
+- [AI Telegram Lead Generation Platform — Persona-Based Outreach System](https://eternious.com/portfolio/ai-telegram-lead-generation/): Persona-based Telegram lead generation built with Python, Node.js and OpenAI: account warm-up, group discovery, campaign sequences and agent hand-off.
+- [CRM Lead Automation — n8n + GoHighLevel + AI Lead Scoring](https://eternious.com/portfolio/crm-lead-automation/): n8n + GoHighLevel pipeline that captures, AI-scores and routes leads, then triggers SMS and email follow-ups. Response time cut from 4 hours to 60 seconds.
+- [Real Estate Lead Automation — n8n + AI Qualification + CRM](https://eternious.com/portfolio/real-estate-lead-automation/): AI real estate lead system: captures enquiries from web forms, WhatsApp, Zillow and Bayut, qualifies and scores them, and alerts agents to hot leads.
+- [WhatsApp Automation with Smart Replies, Campaigns & CRM](https://eternious.com/portfolio/whatsapp-smart-campaigns/): WhatsApp automation beyond bulk messaging: reply-based conversation flows, safe campaign sending, built-in CRM and multi-account support via Green API.
+- [WhatsApp Automation Bot for JustTapIt.co](https://eternious.com/portfolio/justtapit-whatsapp-bot/): WhatsApp Business automation for JustTapIt.co: website-linked messaging workflows, confirmations and follow-ups that cut manual work by 80%.
+- [The Path Finder](https://eternious.com/portfolio/the-path-finder/): Laravel + React platform that uses AI to help high school students plan for college: action plans, resume building, scholarship and internship tracking.
+- [Dyfana](https://eternious.com/portfolio/dyfana/): Hotel booking plus Umrah cab transfers between Jeddah, Mecca and Medina, built with Node.js, NestJS and MySQL with PayPal payments.
+- [Mia Four](https://eternious.com/portfolio/mia-four/): Electric scooter rental and sales platform for Cyprus: multilingual storefront, GPS fleet tracking, Stripe deposits and digital inspections. React + Supabase.
+- [Oka restaurant](https://eternious.com/portfolio/oka-restaurant/): Restaurant management system for Oka: Flutter customer app, rider module with live status and a Laravel admin panel for menus, sales and delivery.

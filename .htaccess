@@ -23,4 +23,8 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.(webp|avif|jpg|jpeg|png|svg|ico)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
+  # pages and text files: browsers check for a new version on every visit, so a deploy shows at once
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
 </IfModule>
