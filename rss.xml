@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Eternious Guides</title>
+    <link>https://eternious.com/blog/</link>
+    <atom:link href="https://eternious.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Practical guides on AI sales agents, CRM automation and WhatsApp bots, by M. Hanzala Shahid, founder of Eternious.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How Much Does an AI Sales Agent Cost in 2026?</title>
+      <link>https://eternious.com/blog/ai-sales-agent-cost-2026/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/ai-sales-agent-cost-2026/</guid>
+      <description>An AI sales agent has a one-off build cost and monthly running costs. At Eternious, fixed-price automation packages start at $50, WhatsApp AI automation is $199, and custom AI sales agents are quoted after a short discovery call. Running costs cover the AI model, automation platform, CRM and messaging fees.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>AI Chatbot vs AI Agent: What's the Difference?</title>
+      <link>https://eternious.com/blog/ai-chatbot-vs-ai-agent/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/ai-chatbot-vs-ai-agent/</guid>
+      <description>An AI chatbot answers questions in a conversation. An AI agent also takes action: it qualifies leads, updates your CRM, books calls and alerts your team. Both use the same language models; an agent is connected to your tools and decides which step comes next. Choose an agent when the costly work happens after the chat.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>n8n vs Make for CRM Automation: Which Should You Use?</title>
+      <link>https://eternious.com/blog/n8n-vs-make-crm-automation/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/n8n-vs-make-crm-automation/</guid>
+      <description>Choose n8n for CRM automation if you want self-hosting, data control, AI agents with custom logic, or many long workflows, because it charges per workflow run. Choose Make if you want a polished visual builder, no server and a low starting price, since it charges per step. Both connect to GoHighLevel and HubSpot.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>How to Automate Lead Follow-Up with AI (Step-by-Step)</title>
+      <link>https://eternious.com/blog/automate-lead-follow-up-with-ai/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/automate-lead-follow-up-with-ai/</guid>
+      <description>Send every lead source to one workflow in n8n or Make, let an AI model score each lead hot, warm or cold, route it by score, update your CRM automatically, follow up on the channel the lead used, and alert a salesperson instantly about hot leads. Measure response time and contact rate before and after.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>WhatsApp Business API Automation: A Practical Guide</title>
+      <link>https://eternious.com/blog/whatsapp-business-api-automation-guide/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/whatsapp-business-api-automation-guide/</guid>
+      <description>Use the WhatsApp Business Platform (API), through Meta or a provider, to automate WhatsApp. Reply with AI inside the 24-hour service window, start conversations with approved templates, message only people who opted in, and log every conversation in your CRM. Meta bills per message, by category and country.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>GoHighLevel vs HubSpot for Automation: An Honest Comparison</title>
+      <link>https://eternious.com/blog/gohighlevel-vs-hubspot-automation/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/gohighlevel-vs-hubspot-automation/</guid>
+      <description>GoHighLevel suits agencies and small service businesses that want CRM, SMS, email, funnels and workflows in one flat-priced platform. HubSpot suits growing B2B teams that want a polished CRM, deep reporting and a large integration marketplace, priced per seat. Both automate well; GoHighLevel leans on messaging, HubSpot on the CRM record.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>AI Automation for Real Estate Agents: Use Cases That Actually Work</title>
+      <link>https://eternious.com/blog/ai-automation-real-estate-agents/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/ai-automation-real-estate-agents/</guid>
+      <description>The AI automations that work for real estate agents are instant replies to every enquiry, AI qualification of buyers, renters, sellers and investors, one CRM fed by portals, WhatsApp and email, instant alerts for hot leads, and personal follow-ups. Start with instant replies; they give the quickest return.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+    <item>
+      <title>n8n AI Agent Tutorial: Building Your First Automated Workflow</title>
+      <link>https://eternious.com/blog/n8n-ai-agent-tutorial/</link>
+      <guid isPermaLink="true">https://eternious.com/blog/n8n-ai-agent-tutorial/</guid>
+      <description>Start an n8n workflow with a Webhook trigger, add an AI Agent node with an OpenAI or Claude chat model, give it tools and memory, ask for structured output, route the result with a Switch node and write it to your CRM. Test with 10 to 20 real messages before activating it.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>M. Hanzala Shahid</dc:creator>
+    </item>
+  </channel>
+</rss>
